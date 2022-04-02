@@ -8,6 +8,8 @@ Below is a full Bill Of Materials (BOM) for this project. I have tried to keep a
 * 1 x AT24C256 Module
 * 1 x Single Neopixel
 * 1 x 4.7K resistor
+* 1 x Male BTF lighting JST 3 pin connector - Alternatively search for WS2811 connector
+* 1 x Female BTF lighting JST 3 pin connector - Alternatively search for WS2811 connector
 * 1 x USB B PCB socket - Alternatively you can use a breakout board. This primarily delivers power to the WeMo's. 
 
 ## Hardware
