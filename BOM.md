@@ -1,5 +1,3 @@
-# BOM
-
 ## Electronics
 * 1 x Wemos D1 Mini
 * 1 x 2 Relay Module (240v 10A)
