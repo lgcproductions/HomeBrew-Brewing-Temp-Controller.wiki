@@ -6,8 +6,8 @@ Welcome to the wiki!
 
 # [**BOM**](#)
 * [Electronic](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#electronics)
-* [Hardware](hardware)
-* [Miscellaneous](miscellaneous)
+* [Hardware](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#hardware)
+* [Miscellaneous](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#miscellaneous)
 
 # Software Instructions
 * [Coming Soon](Coming Soon)
