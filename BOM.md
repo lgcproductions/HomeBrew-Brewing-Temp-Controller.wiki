@@ -1,6 +1,9 @@
+Below is a full Bill Of Materials (BOM) for this project. I have tried to keep all the name's very easily googleable to make purchasing a breeze. With the Female/Male IEC connectors please buy high quality, you are dealing with high voltage and would not want a potential failure due to cheap parts. 
+
 ## Electronics
 * 1 x WeMo's D1 Mini
 * 1 x 2 Relay Module (240v 10A)
+* 1 x 0.96" I2C 128X64 OLED Display
 * 1 x DS18B20
 * 1 x AT24C256 Module
 * 1 x Single Neopixel
