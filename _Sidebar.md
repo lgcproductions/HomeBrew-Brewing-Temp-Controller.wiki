@@ -4,7 +4,7 @@
 
 Welcome to the wiki!
 
-# [**BOM**](#)
+# [**BOM**](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM)
 * [Electronic](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#electronics)
 * [Hardware](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#hardware)
 * [Miscellaneous](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#miscellaneous)
