@@ -14,3 +14,9 @@ Height for the internal partition can be small to save cutting a gap for both th
 * 1 x 153mm x 61mm - Internal partition
 
 # Case Build
+
+Place the bottom on a flat surface and wood glue the two side (left & right ) to the bottom. Clamp (or use rubber bands) the side's to the bottom and leave in a warm place while the wood glue sets. 
+An additional step you can perform is using a combination square make sure the everything is square.
+
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-03%2016.45.36.jpg)
+
