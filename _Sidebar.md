@@ -9,7 +9,7 @@ Welcome to the wiki!
 * [Hardware](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#hardware)
 * [Miscellaneous](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/BOM#miscellaneous)
 
-# [**Wiring Guide**] (https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide)
+# [**Wiring Guide**](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide)
 * [Electronics](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#electronics-schematic)
 * [High Voltage](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#high-voltage-wiring)
 
