@@ -1,6 +1,6 @@
 # Electronics Schematic
 
-
+![schematic](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/Schematics/HomeBrew%20Brewing%20Temp%20Controller%20Circuit%20Schematic.PNG)
 
 # High Voltage Wiring
 
