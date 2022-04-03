@@ -1,1 +1,1 @@
-master
+Make sure you have completed the Wiring guide for the electronics, high voltage, and building the case before proceeding with this master build guide. 
