@@ -13,7 +13,11 @@ Welcome to the wiki!
 * [Electronics](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#electronics-schematic)
 * [High Voltage](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#high-voltage-wiring)
 
-# Miscellaneous 
+# [**Case Build**](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Case-Build)
+* [BOM](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Case-Build#bom)
 * [Case Build](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Case-Build)
+
+# Miscellaneous 
+* [Coming Soon](Coming Soon)
 
 # [**Master Build Guide**](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Master-Build-Guide)
