@@ -20,3 +20,16 @@ An additional step you can perform is using a combination square make sure the e
 
 ![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-03%2016.45.36.jpg)
 
+## Back plate.
+
+on the inside of the back plate, measure 10mm from the bottom, left, and right side. 
+From the right side measure 15mm from the edge and draw a line. 
+From the bottom side measure 15mm and draw a line.
+
+Now starting from the right side and from the 15mm line. Lay flat the IEC13 and trace around it and mark the holes for the bolts.
+From the left side of this, measure 5mm and draw a line. Lay the female C13 socket with the edge lined up with the line you drew, trace around the socket.
+
+from the left side, measure 5mm and draw a line. Again trace around the IEC socket.
+
+From the left side measure 15mm and trace around the USB B socket. 
+
