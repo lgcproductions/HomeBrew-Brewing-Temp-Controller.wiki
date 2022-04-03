@@ -15,3 +15,5 @@ Welcome to the wiki!
 
 # Miscellaneous 
 * [Case Build](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Case-Build)
+
+# [**Master Build Guide**](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Master-Build-Guide)
