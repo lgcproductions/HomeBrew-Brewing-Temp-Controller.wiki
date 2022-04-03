@@ -11,7 +11,7 @@ Welcome to the wiki!
 
 # Wiring Guide
 * [Electronics](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#electronics-schematic)
-* [High Voltage](Coming Soon)
+* [High Voltage](https://github.com/lgcproductions/HomeBrew-Brewing-Temp-Controller/wiki/Wiring-Guide#high-voltage-wiring)
 
 # Case Build
 * [Coming Soon](Coming Soon)
