@@ -1,4 +1,6 @@
-# Electronics Wiring
+# Electronics Schematic
+
+
 
 # High Voltage Wiring
 
