@@ -35,6 +35,7 @@ I built the case out of 10mm OSB 3 Board. With a front covering using 3mm brown 
 
 ## Optional
 
+* 1 x 5mm LED holder - used to pass the cables through for the temp probe. 
 * Rubber bands - Used for construction of the case to old it together while the wood glue sets.
 * Large clamp - Can be used in place of rubber bands to clamp the case while the wood glue sets.
 * Combination Square - Useful for making sure the case is square.
