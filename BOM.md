@@ -21,8 +21,8 @@ Below is a full Bill Of Materials (BOM) for this project. I have tried to keep a
 * 6 x M3 16mm bolts/nuts/washers
 * M3 Nylon Female/Male standoff's and nut's ect.
 
-* Fully Insulated Female Spade Connectors (6.3mm)
-* WAGO connectors (221 - 3 way)
+* 13 x Fully Insulated Female Spade Connectors (6.3mm) - Grab a couple extra just in case.
+* 3 x WAGO connectors (221 - 3 way)
 
 * Mains cable for internal wiring.
 
@@ -35,7 +35,8 @@ I built the case out of 10mm OSB 3 Board. With a front covering using 3mm brown 
 
 ## Optional
 
-* 1 x 5mm LED holder - used to pass the cables through for the temp probe. 
+* 1 x 5mm LED holder - used to pass the cables through for the temp probe.
+* 4 x Conical rubber feet.
 * Rubber bands - Used for construction of the case to old it together while the wood glue sets.
 * Large clamp - Can be used in place of rubber bands to clamp the case while the wood glue sets.
 * Combination Square - Useful for making sure the case is square.
