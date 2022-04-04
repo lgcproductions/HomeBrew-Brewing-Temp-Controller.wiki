@@ -18,7 +18,7 @@ Below is a full Bill Of Materials (BOM) for this project. I have tried to keep a
 
 * 2 x IEC In-line connector C14 rewireable 10A     - To change the plug on the heater/cooler
 
-* M3 bolts 16mm
+* 6 x M3 16mm bolts/nuts/washers
 * M3 Nylon Female/Male standoff's and nut's ect.
 
 * Fully Insulated Female Spade Connectors (6.3mm)
