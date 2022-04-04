@@ -33,3 +33,4 @@ from the left side, measure 5mm and draw a line. Again trace around the IEC sock
 
 From the left side measure 15mm and trace around the USB B socket. 
 
+6.5mm drill bit for the LED cap for the temp prob wires.
