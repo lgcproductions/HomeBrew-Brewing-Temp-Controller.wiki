@@ -2,6 +2,16 @@
 
 ![schematic](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/Schematics/HomeBrew%20Brewing%20Temp%20Controller%20Circuit%20Schematic.PNG)
 
+Cut a length of red and black wire to 200mm. Solder each one to it's respective pin on the USB B connector. As I wanted a more secure connection to the pins I made a small donor board from strip board. 
+Hot glue the USB B socket into the wood.
+
+Circuit board soldering
+
+1.  4.7K resistor
+2. solder all headers (male OLED and Relay. Female for wemos)
+3. Solder the AT24C256 eprom board
+
+
 # High Voltage Wiring
 
 Measure a 55m piece of Live wire, strip both ends and crimp two spade connectors onto it. Connect to the Live terminal on the IEC13 and the top right terminal on the switch. 
