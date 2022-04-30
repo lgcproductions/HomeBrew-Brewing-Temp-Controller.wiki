@@ -14,26 +14,42 @@ Circuit board soldering
 
 # High Voltage Wiring
 
-Measure a 55m piece of Live wire, strip both ends and crimp two spade connectors onto it. Connect to the Live terminal on the IEC13 and the top right terminal on the switch. 
+## Step One
+Cut a length of Live Wire to  55m. Strip both ends, crimp two spade connectors onto each end. Connect to the Live terminal on the IEC13 and the top right terminal of the switch. 
 
 ![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-04%2019.17.30.jpg)
 
+## Step Two
+Cut a length of 65mm Neutral wire. Strip both ends and crimp a spade connector onto each end. Connect to the Neutral terminal on the IEC13 and to the top  left terminal of the switch.
+![coming soon](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-04%2019.23.27.jpg)
 
-Measure a 65mm piece of Neutral wire, strip both ends and crimp two spade connectors onto it. Connect the top left terminal of the switch to the Neutral terminal on the IEC13.
+## Step Three
+Cut two (2) lengths of earth cable to 51mm each. Strip both ends and add only _**ONE**_ spade connector to one end.
+Now cut a 86mm piece of earth cable. Add a spade connector to only _**one**_ end. Place each wire without a spade connector into a 3-way wago connector to form a each 'harness'.
+![earth-wago-harness](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-04%2019.46.41.jpg)
 
-Measure a 51mm piece if earth cable, strip both ends and add a spade connector to only one end. Do this twice, the end with no spade connection place into the Wago connector.
-cut a 86mm piece, spade one end, other end into the wago connector. now hook up all earth terminals.
+Now connect all the earth connectors as shown.
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/images/2022-04-04%2019.53.02.jpg)
 
-103mm neutral wire, add a spade connector to one end and the other end into a wago connector. Measure a 72mm neutral wire, spade one end and the other intio the wago connector
-90mm neutral, spade one end, other end into the wago connector, then connect the end with the spade connector to the bottom left terminal on the switch. 
+## Step Four
+Cut a 103mm neutral wire. Strip both ends and add a spade connector to _**one**_ end.
+Cut a 72mm neutral wire. Strip both ends and add a spade connector to _**one**_ end.
+Cut a 90mm neutral wire. Strip both ends and add a spade connector to _**one**_ end.
+Now add all the end's without a spade connector into a 3-way wago connector to create a neutral harness like the earth one. Connect all neutral terminals on all the IEC connectors as shown. (One end goes into the bottom left terminal for the switch. 
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/imagestwo/2022-04-04%2020.06.23.jpg)
+
+## Step Five
+Cut a length of live cable to 40mm. Strip both ends and crimp a spade connector onto _**one**_ end. Connect the end with the spade connector to the  bottom right terminal of the switch. Then the other end with no spade connector into a wago 3-way connector
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/imagestwo/2022-04-04%2020.19.14.jpg)
 
 
-cut a length of live cable 40mm and crimp a spade connector onto one end and connect to the bottom right terminal of the switch. The other into a wago 3way connector
-
+## Step Six
 Measure a 95mm length of live cable, strip both end's, one end connects to the wago connector and the other to com2 of the relay.
 65mm, connect to com1 on the relay and to wago.
 180mm, K1 (com1), conect to NO (normally open), spade other end and connect.
 150mm, K2 (com2) - No. spade other end and connect.
 
 95mm
+
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/imagestwo/2022-04-04%2021.14.57.jpg)
 
