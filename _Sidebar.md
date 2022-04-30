@@ -1,6 +1,6 @@
 | Current Version|
 | :---: |
-| [**0.3**](#) |
+| [**0.3.1**](#) |
 
 Welcome to the wiki!
 
