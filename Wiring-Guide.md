@@ -2,14 +2,25 @@
 
 ![schematic](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/Schematics/HomeBrew%20Brewing%20Temp%20Controller%20Circuit%20Schematic.PNG)
 
+## Power In
 Cut a length of red and black wire to 200mm. Solder each one to it's respective pin on the USB B connector. As I wanted a more secure connection to the pins I made a small donor board from strip board. 
 Hot glue the USB B socket into the wood.
 
-Circuit board soldering
+## Circuit board soldering
+Either using protoboard or a purchased PCB. Solder the circuit board components.
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/pcbimages/2022-04-20%2018.37.13.jpg)
 
-1.  4.7K resistor
-2. solder all headers (male OLED and Relay. Female for wemos)
-3. Solder the AT24C256 eprom board
+## Step One
+Start by soldering the 4.7K resistor.
+ ![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/pcbimages/2022-04-20%2019.33.19.jpg)
+
+## Step Two
+Add all the headers. OLED and relay use male headers with the wemos utalizing female headers. You can use different one's if you require. 
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/pcbimages/2022-04-20%2019.37.30.jpg)
+
+## Step Three
+Solder the AT24c256 EEPROM board.
+![](https://github.com/lgcproductions/Image-Storage/blob/main/HomeBrew-Brewing-Temp-Controller/pcbimages/2022-04-20%2019.45.26.jpg)
 
 
 # High Voltage Wiring
